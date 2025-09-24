@@ -1,0 +1,4 @@
+data/*
+*.json
+*.gz
+.DS_Store
